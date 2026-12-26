@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Led_breathing/Led_breathing.srcs/sources_1/new/breathing_led.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'breathing_led'
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Led_breathing/Led_breathing.srcs/sim_1/new/tb_breathing_led.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_breathing_led'
